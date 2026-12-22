@@ -3,86 +3,6 @@
   <channel id="KapamilyaChannel.ph">
     <display-name>Kapamilya Channel</display-name>
   </channel>
-  <programme start="20261221053000 +0800" stop="20261221060000 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">Kapamilya Daily Mass</title>
-    <desc lang="en">Daily morning mass celebration.</desc>
-  </programme>
-  <programme start="20261221060000 +0800" stop="20261221070000 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">School Anywhere</title>
-    <desc lang="en">Educational program by Knowledge Channel.</desc>
-  </programme>
-  <programme start="20261221070000 +0800" stop="20261221073000 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">The Flying House</title>
-    <desc lang="en">Animated Bible stories for kids.</desc>
-  </programme>
-  <programme start="20261221073000 +0800" stop="20261221080000 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">Superbook Reimagined</title>
-    <desc lang="en">3D animated Bible series.</desc>
-  </programme>
-  <programme start="20261221080000 +0800" stop="20261221100000 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">Blockbusters sa Umaga</title>
-    <desc lang="en">Morning movie block featuring hit films.</desc>
-  </programme>
-  <programme start="20261221100000 +0800" stop="20261221110000 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">Oh My Gan!</title>
-    <desc lang="en">Variety/Entertainment show.</desc>
-  </programme>
-  <programme start="20261221110000 +0800" stop="20261221120000 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">Face to Face with Ate Koring</title>
-    <desc lang="en">Public service talk show.</desc>
-  </programme>
-  <programme start="20261221120000 +0800" stop="20261221143000 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">It's Showtime</title>
-    <desc lang="en">Noontime variety and talent show.</desc>
-  </programme>
-  <programme start="20261221143000 +0800" stop="20261221151500 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">My Bespren Emman</title>
-    <desc lang="en">Afternoon drama series.</desc>
-  </programme>
-  <programme start="20261221151500 +0800" stop="20261221160000 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">Can't Buy Me Love</title>
-    <desc lang="en">Romantic drama series.</desc>
-  </programme>
-  <programme start="20261221160000 +0800" stop="20261221164500 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">High Street</title>
-    <desc lang="en">Youth drama and thriller series.</desc>
-  </programme>
-  <programme start="20261221164500 +0800" stop="20261221173000 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">Happiness</title>
-    <desc lang="en">KDrama series dubbed in Tagalog.</desc>
-  </programme>
-  <programme start="20261221173000 +0800" stop="20261221174500 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">TV Patrol Express</title>
-    <desc lang="en">Quick summary of top news stories.</desc>
-  </programme>
-  <programme start="20261221174500 +0800" stop="20261221183000 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">Minute to Win It</title>
-    <desc lang="en">Game show hosted by Luis Manzano.</desc>
-  </programme>
-  <programme start="20261221183000 +0800" stop="20261221200000 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">TV Patrol</title>
-    <desc lang="en">Flagship news program of ABS-CBN.</desc>
-  </programme>
-  <programme start="20261221200000 +0800" stop="20261221204500 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">FPJ's Batang Quiapo</title>
-    <desc lang="en">Action drama starring Coco Martin.</desc>
-  </programme>
-  <programme start="20261221204500 +0800" stop="20261221213000 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">Sigabo / Primetime Drama</title>
-    <desc lang="en">ABS-CBN Primetime Bida drama series.</desc>
-  </programme>
-  <programme start="20261221213000 +0800" stop="20261221221500 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">Someone, Someday</title>
-    <desc lang="en">Kapamilya romance-drama series.</desc>
-  </programme>
-  <programme start="20261221221500 +0800" stop="20261221224500 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">The World Tonight</title>
-    <desc lang="en">Late-night news broadcast.</desc>
-  </programme>
-  <programme start="20261221224500 +0800" stop="20261221235900 +0800" channel="KapamilyaChannel.ph">
-    <title lang="en">Movie Central Presents</title>
-    <desc lang="en">Late night movie feature.</desc>
-  </programme>
   <programme start="20261222053000 +0800" stop="20261222060000 +0800" channel="KapamilyaChannel.ph">
     <title lang="en">Kapamilya Daily Mass</title>
     <desc lang="en">Daily morning mass celebration.</desc>
@@ -502,5 +422,85 @@
   <programme start="20261227223000 +0800" stop="20261227233000 +0800" channel="KapamilyaChannel.ph">
     <title lang="en">Sunday's Best</title>
     <desc lang="en">Documentaries and special events.</desc>
+  </programme>
+  <programme start="20261228053000 +0800" stop="20261228060000 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">Kapamilya Daily Mass</title>
+    <desc lang="en">Daily morning mass celebration.</desc>
+  </programme>
+  <programme start="20261228060000 +0800" stop="20261228070000 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">School Anywhere</title>
+    <desc lang="en">Educational program by Knowledge Channel.</desc>
+  </programme>
+  <programme start="20261228070000 +0800" stop="20261228073000 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">The Flying House</title>
+    <desc lang="en">Animated Bible stories for kids.</desc>
+  </programme>
+  <programme start="20261228073000 +0800" stop="20261228080000 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">Superbook Reimagined</title>
+    <desc lang="en">3D animated Bible series.</desc>
+  </programme>
+  <programme start="20261228080000 +0800" stop="20261228100000 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">Blockbusters sa Umaga</title>
+    <desc lang="en">Morning movie block featuring hit films.</desc>
+  </programme>
+  <programme start="20261228100000 +0800" stop="20261228110000 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">Oh My Gan!</title>
+    <desc lang="en">Variety/Entertainment show.</desc>
+  </programme>
+  <programme start="20261228110000 +0800" stop="20261228120000 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">Face to Face with Ate Koring</title>
+    <desc lang="en">Public service talk show.</desc>
+  </programme>
+  <programme start="20261228120000 +0800" stop="20261228143000 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">It's Showtime</title>
+    <desc lang="en">Noontime variety and talent show.</desc>
+  </programme>
+  <programme start="20261228143000 +0800" stop="20261228151500 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">My Bespren Emman</title>
+    <desc lang="en">Afternoon drama series.</desc>
+  </programme>
+  <programme start="20261228151500 +0800" stop="20261228160000 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">Can't Buy Me Love</title>
+    <desc lang="en">Romantic drama series.</desc>
+  </programme>
+  <programme start="20261228160000 +0800" stop="20261228164500 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">High Street</title>
+    <desc lang="en">Youth drama and thriller series.</desc>
+  </programme>
+  <programme start="20261228164500 +0800" stop="20261228173000 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">Happiness</title>
+    <desc lang="en">KDrama series dubbed in Tagalog.</desc>
+  </programme>
+  <programme start="20261228173000 +0800" stop="20261228174500 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">TV Patrol Express</title>
+    <desc lang="en">Quick summary of top news stories.</desc>
+  </programme>
+  <programme start="20261228174500 +0800" stop="20261228183000 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">Minute to Win It</title>
+    <desc lang="en">Game show hosted by Luis Manzano.</desc>
+  </programme>
+  <programme start="20261228183000 +0800" stop="20261228200000 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">TV Patrol</title>
+    <desc lang="en">Flagship news program of ABS-CBN.</desc>
+  </programme>
+  <programme start="20261228200000 +0800" stop="20261228204500 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">FPJ's Batang Quiapo</title>
+    <desc lang="en">Action drama starring Coco Martin.</desc>
+  </programme>
+  <programme start="20261228204500 +0800" stop="20261228213000 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">Sigabo / Primetime Drama</title>
+    <desc lang="en">ABS-CBN Primetime Bida drama series.</desc>
+  </programme>
+  <programme start="20261228213000 +0800" stop="20261228221500 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">Someone, Someday</title>
+    <desc lang="en">Kapamilya romance-drama series.</desc>
+  </programme>
+  <programme start="20261228221500 +0800" stop="20261228224500 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">The World Tonight</title>
+    <desc lang="en">Late-night news broadcast.</desc>
+  </programme>
+  <programme start="20261228224500 +0800" stop="20261228235900 +0800" channel="KapamilyaChannel.ph">
+    <title lang="en">Movie Central Presents</title>
+    <desc lang="en">Late night movie feature.</desc>
   </programme>
 </tv>
